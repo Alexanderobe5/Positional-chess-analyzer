@@ -19,12 +19,12 @@ recurring positional weaknesses.
 - **Auto-fetch** games from Chess.com and Lichess (free public APIs, no key).
 
 ## Run it
-It is a single self-contained HTML file — open `positional-chess-analyzer.html`
+It is a single self-contained HTML file — open `index.html`
 in any browser. The chess engine (chess.js) is embedded, so it works offline.
 Auto-fetch works best when the file is hosted on an https URL.
 
 ## Deploy for free
-- **Fastest:** drag `positional-chess-analyzer.html` onto https://app.netlify.com/drop
+- **Fastest:** drag `index.html` onto https://app.netlify.com/drop
   → instant free https URL, no account needed to test.
 - **Persistent / private source:** push this repo to a *private* GitHub repo and
   connect it to Cloudflare Pages or Netlify (both free).
